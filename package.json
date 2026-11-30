@@ -50,7 +50,7 @@
     "url": "git+https://github.com/kesheC/jsonl-beaver.git"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
+    "@types/node": "^22.20.7",
     "@vitest/coverage-v8": "^4.1.12",
     "typescript": "^7.0.2",
     "vitest": "^4.1.12"
